@@ -106,7 +106,7 @@ opt.spelllang = { "en" }
 opt.splitbelow = true -- Put new windows below current
 opt.splitkeep = "screen"
 opt.splitright = true -- Put new windows right of current
-vim.opt.statuscolumn = "%=%{v:lnum == line('.') ? v:lnum : ' '} %{v:relnum == 0 ? ' ' : v:relnum}|  "
+vim.opt.statuscolumn = "%=%{v:lnum == line('.') ? v:lnum : ' '} %{v:relnum == 0 ? ' ' : v:relnum}|%s"
 opt.tabstop = 2 -- Number of spaces tabs count for
 opt.softtabstop = 2
 opt.expandtab = true
