@@ -11,26 +11,26 @@ Before anything else, make sure you have these installed:
 - **Framework:** LazyVim (bootstrapped automatically by lazy.nvim)
 - **Theme:** Catppuccin
 - **Compiler & Build Tools:** gcc or clang, make (essential for building
-Treesitter parsers and native C extensions)
+  Treesitter parsers and native C extensions), gdb.
 - **Treesitter:** tree-sitter-cli (required by nvim-treesitter to compile
-syntax parsers without errors)
+  syntax parsers without errors)
 - **Search & Navigation:** ripgrep, fd (for ultra-fast file navigation and grep
-via fzf-lua)
-- **LSP & Tooling Providers (Mason):** git, curl, unzip, tar, gzip, nodejs &
-npm, python3 & venv
+  via fzf-lua)
+- **LSP & Tooling Providers (Mason):** git & lazygit, curl, unzip, tar, gzip, nodejs &
+  npm, python3 & venv
 - **Fonts:** JetBrainsMono Nerd Font
 - **Clipboard:** wl-clipboard (Sway - which I use - uses Wayland;
-use xclip or xsel if your system uses X11)
+  use xclip or xsel if your system uses X11)
 
 ## **Getting started:**
 
 If you are setting up on a brand new, empty system without neovim:
 
-### 1. Install *Neovim* (>= 0.10.0)
+### 1. Install _Neovim_ (>= 0.10.0)
 
 > **Note:** LazyVim requires modern Neovim (>= 0.9.0, 0.10+ recommended).
-Default package managers on Debian/Ubuntu stable often ship severely outdated
-versions. Make sure to get a recent release!
+> Default package managers on Debian/Ubuntu stable often ship severely outdated
+> versions. Make sure to get a recent release!
 
 - On Arch-based distros:
 
@@ -99,20 +99,20 @@ and archive extraction needed by Mason:
 - On Arch-based distros:
 
   ```sh
-  sudo pacman -S ripgrep fd git curl unzip tar gzip wl-clipboard 
+  sudo pacman -S ripgrep fd git curl unzip tar gzip wl-clipboard
   ```
 
 - On Debian-based distros:
 
   ```sh
-  sudo apt install ripgrep fd-find git curl unzip tar gzip wl-clipboard 
+  sudo apt install ripgrep fd-find git curl unzip tar gzip wl-clipboard
   ln -sf $(which fdfind) ~/.local/bin/fd
   ```
 
 - On Redhat-based distros:
 
   ```sh
-  sudo dnf install ripgrep fd-find git curl unzip tar gzip wl-clipboard 
+  sudo dnf install ripgrep fd-find git curl unzip tar gzip wl-clipboard
   ```
 
 ### 4. Install Node.js & Python (for Mason LSP servers & formatters)
@@ -166,23 +166,23 @@ nvim
 ```
 
 - `lazy.nvim` will automatically bootstrap itself and clone all plugins
-(LazyVim, Catppuccin, LSP extras, etc.).
+  (LazyVim, Catppuccin, LSP extras, etc.).
 - Treesitter will compile all syntax parsers.
 - Wait a minute or two until all installation bars complete.
 
 ## Disclaimer
 
 - **Fonts are key:** If you see square boxes / weird ass icon / broken glyphs
-in your file tree or statusline, it is a font problem. Set your terminal
-emulator font to **JetBrainsMono Nerd Font** (or any Nerd Font v3.0+ you're using).
+  in your file tree or statusline, it is a font problem. Set your terminal
+  emulator font to **JetBrainsMono Nerd Font** (or any Nerd Font v3.0+ you're using).
 - **Treesitter check:** If treesitter warns about missing parsers or compiler
-errors, verify that `gcc` and `tree-sitter` are in your `$PATH`.
-You can run `:checkhealth vim.treesitter` or `:TSUpdate` inside Neovim anytime.
+  errors, verify that `gcc` and `tree-sitter` are in your `$PATH`.
+  You can run `:checkhealth vim.treesitter` or `:TSUpdate` inside Neovim anytime.
 - **LSP & Formatters:** Language servers, linters, and formatters are managed by
-Mason. Type `:Mason` inside Neovim anytime to view installed servers or
-install additional ones.
+  Mason. Type `:Mason` inside Neovim anytime to view installed servers or
+  install additional ones.
 - **Keymaps:** Press `<Space>` (the leader key) and pause for a brief moment —
-`which-key` will pop up with an interactive cheatsheet of all
-available shortcuts.
+  `which-key` will pop up with an interactive cheatsheet of all
+  available shortcuts.
 - **Diagnostics check:** Run `:checkhealth` anytime to diagnose any system or
-plugin issues.
+  plugin issues.
