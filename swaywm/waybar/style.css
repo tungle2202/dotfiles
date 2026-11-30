@@ -1,210 +1,190 @@
 /* Catppuccin Frappé Palette */
-@define-color base      #303446;
-@define-color mantle    #292c3c;
-@define-color crust     #232634;
-@define-color surface0  #414559;
-@define-color surface1  #51576d;
-@define-color surface2  #626880;
-@define-color overlay0  #737994;
-@define-color subtext0  #a5adce;
-@define-color subtext1  #b5bfe2;
-@define-color text      #c6d0f5;
-@define-color blue      #8caaee;
-@define-color lavender  #babbf1;
-@define-color sapphire  #85c1dc;
-@define-color teal      #81c8be;
-@define-color green     #a6d189;
-@define-color yellow    #e5c890;
-@define-color peach     #ef9f76;
-@define-color maroon    #ea999c;
-@define-color red       #e78284;
-@define-color flamingo  #eebebe;
+@define-color base #303446;
+@define-color mantle #292c3c;
+@define-color crust #232634;
+@define-color surface0 #414559;
+@define-color surface1 #51576d;
+@define-color surface2 #626880;
+@define-color overlay0 #737994;
+@define-color subtext0 #a5adce;
+@define-color subtext1 #b5bfe2;
+@define-color text #c6d0f5;
+@define-color blue #8caaee;
+@define-color lavender #babbf1;
+@define-color sapphire #85c1dc;
+@define-color teal #81c8be;
+@define-color green #a6d189;
+@define-color yellow #e5c890;
+@define-color peach #ef9f76;
+@define-color maroon #ea999c;
+@define-color red #e78284;
+@define-color flamingo #eebebe;
 @define-color rosewater #f2d5cf;
 
 * {
-    font-family: "JetBrainsMono Nerd Font", Roboto, Helvetica, Arial, sans-serif;
-    font-size: 13px;
-    border: none;
-    border-radius: 0;
+  font-family: "JetBrainsMono Nerd Font", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
 }
 
 window#waybar {
-    background-color: transparent;
-    color: @text;
+  background-color: transparent;
+  color: @text;
 }
 
 #workspaces {
-    background-color: @mantle;
-    border-radius: 8px;
-    margin: 4px 2px;
-    padding: 2px 4px;
+  background-color: @mantle;
+  border-radius: 8px;
+  margin: 4px 2px;
+  padding: 2px 4px;
 }
 
 #workspaces button {
-    padding: 0 8px;
-    color: @subtext0;
-    background-color: transparent;
-    border-radius: 6px;
-    margin: 0 2px;
+  padding: 0 8px;
+  color: @subtext0;
+  background-color: transparent;
+  border-radius: 6px;
+  margin: 0 2px;
 }
 
 #workspaces button:hover {
-    background-color: @surface0;
-    color: @blue;
+  background-color: @surface0;
+  color: @blue;
 }
 
-#workspaces button.active, 
+#workspaces button.active,
 #workspaces button.focused {
-    background-color: #f2cdcd; /* Màu Flamingo của Catppuccin */
-    color: @base;
-    font-weight: bold;
+  background-color: @flamingo;
+  color: @base;
+  font-weight: bold;
 }
 
 #workspaces button.urgent {
-    background-color: @red;
-    color: @base;
+  background-color: @red;
+  color: @base;
 }
 
-#mode, #scratchpad {
-    background-color: @mantle;
-    padding: 0 10px;
-    margin: 4px 2px;
-    border-radius: 8px;
+#mode,
+#scratchpad {
+  background-color: @mantle;
+  padding: 0 10px;
+  margin: 4px 2px;
+  border-radius: 8px;
 }
 
-#mode { color: @peach; }
-#scratchpad { color: @lavender; }
+#mode {
+  color: @peach;
+}
+
+#scratchpad {
+  color: @lavender;
+}
 
 #window {
-    background-color: @mantle;
-    border-radius: 8px;
-    margin: 4px 2px;
-    padding: 2px 12px;
-    color: @text;
-    font-weight: bold;
+  background-color: @mantle;
+  border-radius: 8px;
+  margin: 4px 2px;
+  padding: 2px 12px;
+  font-weight: bold;
 }
 
 window#waybar.empty #window {
-    background-color: transparent;
-    padding: 0;
-    margin: 0;
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
 }
 
-#clock { 
-    background-color: @mantle;
-    border-radius: 8px;
-    margin: 4px 2px;
-    padding: 0 14px;
-    color: @blue;
-    font-weight: bold;
+#clock {
+  background-color: @mantle;
+  border-radius: 8px;
+  margin: 4px 2px;
+  padding: 0 14px;
+  color: @blue;
+  font-weight: bold;
 }
 
-#hardware,
-.hardware,
-.modules-right > widget > box {
-    background-color: @mantle;
-    border-radius: 8px;
-    margin: 4px 2px;
-    padding: 2px 4px;
+#hardware {
+  background-color: @mantle;
+  border-radius: 8px;
+  margin: 4px 2px;
+  padding: 2px 4px;
 }
 
-.modules-right {
-    background-color: transparent;
-    margin: 0;
-    padding: 0;
+#hardware > widget > * {
+  padding: 0 8px;
+  margin: 0 2px;
+  border-radius: 6px;
+  transition: background-color 0.15s ease;
 }
 
-#hardware #tray,
-#hardware #pulseaudio,
-#hardware #backlight,
-#hardware #network,
-#hardware #keyboard-state,
-#hardware #battery,
-.modules-right #tray,
-.modules-right #pulseaudio,
-.modules-right #backlight,
-.modules-right #network,
-.modules-right #keyboard-state,
-.modules-right #battery {
-    background-color: transparent;
-    padding: 0 8px;
-    margin: 0 2px;
-    border-radius: 6px;
-    transition: background-color 0.15s ease;
+#hardware > widget > *:hover {
+  background-color: @surface0;
+  font-weight: bold;
 }
 
-#hardware #tray:hover,
-#hardware #pulseaudio:hover,
-#hardware #backlight:hover,
-#hardware #network:hover,
-#hardware #keyboard-state:hover,
-#hardware #battery:hover,
-.modules-right #tray:hover,
-.modules-right #pulseaudio:hover,
-.modules-right #backlight:hover,
-.modules-right #network:hover,
-.modules-right #keyboard-state:hover,
-.modules-right #battery:hover {
-    background-color: @surface0;
-    font-weight: bold;
+#memory {
+  color: @lavender;
 }
 
-#tray {
-    color: @text;
+#disk {
+  color: @peach;
+}
+
+#memory.warning,
+#disk.warning {
+  color: @yellow;
+}
+
+#memory.critical,
+#disk.critical {
+  color: @red;
 }
 
 #pulseaudio {
-    color: @sapphire;
+  color: @sapphire;
 }
 
 #pulseaudio.muted {
-    background-color: transparent;
-    color: @red;
+  color: @red;
 }
 
 #backlight {
-    color: @yellow;
+  color: @yellow;
 }
 
 #network {
-    color: @teal;
+  color: @teal;
 }
 
 #network.disconnected {
-    background-color: transparent;
-    color: @red;
-}
-
-#keyboard-state {
-    color: @maroon;
+  color: @red;
 }
 
 #battery {
-    color: @green;
+  color: @green;
 }
 
 #battery.critical:not(.charging) {
-    background-color: transparent;
-    color: @red;
+  color: @red;
 }
 
 menu {
-    background-color: @mantle;
-    border-radius: 8px;
-    border: 1px solid @surface0;
-    padding: 4px;
-    color: @text;
+  background-color: @mantle;
+  border-radius: 8px;
+  border: 1px solid @surface0;
+  padding: 4px;
+  color: @text;
 }
 
 menuitem {
-    border-radius: 6px;
-    padding: 6px 14px;
-    margin: 2px 0;
-    transition: background-color 0.15s ease, color 0.15s ease;
+  border-radius: 6px;
+  padding: 6px 14px;
+  margin: 2px 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 menuitem:hover {
-    background-color: @surface0;
-    color: @blue;
+  background-color: @surface0;
+  color: @blue;
 }
-
