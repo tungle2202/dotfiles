@@ -9,9 +9,9 @@ Make sure you have these installed:
 - **Bar:** waybar
 - **Launcher:** [look](https://github.com/kunkka19xx/look)
 - **Fonts:** JetBrainsMono Nerd Font
-- **Terminal:** Alacritty
+- **Terminal:** Kitty
 
-> You can replace 'look'(lookapp) and 'alacritty' with any launcher or terminal
+> You can replace 'look'(lookapp) and 'kitty' with any launcher or terminal
 emulator you like,
 just remember to change the sway config file
 
