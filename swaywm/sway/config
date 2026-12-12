@@ -39,8 +39,8 @@ set $term kitty
 set $menu lookapp
 
 # Monitor declaration
-set $laptop   eDP-2
-set $external HDMI-A-1
+set $laptop   eDP-1
+set $external HDMI-A-5
 
 # Screenshot directory
 set $shot_dir ~/Pictures/captured
@@ -63,6 +63,9 @@ set $mantle    #292c3c
 
 exec fcitx5 -d --replace
 exec lookapp
+exec --no-startup-id sh -lc '[ -x /usr/lib/pam_kwallet_init ] && /usr/lib/pam_kwallet_init'
+exec /usr/lib/polkit-kde-authentication-agent-1
+exec kwalletd6
 
 # Auto sleep:
 # exec swayidle -w \
